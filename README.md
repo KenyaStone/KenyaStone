@@ -1,16 +1,13 @@
-## Hi there 👋
+# Yo, I'm KenyaStone 🌙
 
-<!--
-**KenyaStone/KenyaStone** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I break things, then fix them. Researcher.
 
-Here are some ideas to get you started:
+**About me:** Researcher · TypeScript & Node.js.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Fun fact:** I read changelogs for fun.
+
+**Interests:** APIs and automation
+
+**Things I build with:** Go, Haskell, TypeScript & Next.js, TypeScript, Python & SQL
+
+Thanks for reading — feel free to look around.
